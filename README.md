@@ -249,3 +249,145 @@ Example:
 ## License
 
 This project is intended for educational and development purposes.
+
+
+# Coupon Management REST API
+
+A RESTful backend API for managing discount coupons. This API retrieves coupon information, including coupon codes, discount types, and discount values, in JSON format.
+
+## Base URL
+
+```text
+https://blog-backend-ayla.onrender.com
+```
+
+## API Endpoints
+
+### 1. Get All Coupons
+
+Retrieves all discount coupons stored in the database.
+
+- **Method:** `GET`
+- **Endpoint:** `/api/coupon`
+- **Full URL:** https://blog-backend-ayla.onrender.com/api/coupon
+- **Content-Type:** `application/json`
+
+#### Example Request
+
+```http
+GET /api/coupon
+```
+
+#### Example Response
+
+```json
+{
+  "errors": false,
+  "data": [
+    {
+      "_id": "6b1fdaf32a1414877b31ecfc",
+      "code": "awtrekgre",
+      "discountType": "fifty rupees off",
+      "discountValue": 50,
+      "createdAt": "2026-12-14T12:02:59.742Z",
+      "updatedAt": "2026-12-14T12:02:59.742Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b20a89eabe7c23fe2f2dfb3",
+      "code": "awtrekgre",
+      "discountType": "fifty rupees off",
+      "discountValue": 50,
+      "createdAt": "2026-12-15T02:40:30.555Z",
+      "updatedAt": "2026-12-15T02:40:30.555Z",
+      "__v": 0
+    }
+  ]
+}
+```
+
+## Response Structure
+
+| Field | Description |
+|---|---|
+| errors | Indicates whether an error occurred |
+| data | Contains the list of discount coupons |
+| _id | Unique coupon identifier |
+| code | Coupon code used for discounts |
+| discountType | Type of discount offered |
+| discountValue | Discount amount or value |
+| createdAt | Coupon creation timestamp |
+| updatedAt | Last modification timestamp |
+| __v | Mongoose version key |
+
+## Technologies Used
+
+- **Node.js** – JavaScript runtime environment.
+- **Express.js** – Backend web application framework.
+- **MongoDB** – NoSQL database for storing coupon information.
+- **Mongoose** – MongoDB object data modeling library.
+- **REST API** – Communication between frontend and backend.
+- **JSON** – Data exchange format.
+
+## How to Test the API
+
+1. Open Postman or a web browser.
+2. Enter the API URL:
+
+   `https://blog-backend-ayla.onrender.com/api/coupon`
+
+3. Select the `GET` method in Postman.
+4. Click the **Send** button.
+5. View the JSON response containing all available coupon records.
+
+## Error Handling
+
+The API uses an `errors` field to indicate whether an error occurred.
+
+Example:
+
+```json
+{
+  "errors": true,
+  "message": "Something went wrong"
+}
+```
+
+*This is an illustrative error response.*
+
+## Project Features
+
+- Retrieve all available discount coupons.
+- Store unique coupon identifiers.
+- Maintain coupon codes.
+- Define discount types.
+- Store discount values.
+- Track coupon creation and modification timestamps.
+- Retrieve coupon information in JSON format.
+
+## Future Enhancements
+
+- Create new discount coupons.
+- Update existing coupons.
+- Delete expired coupons.
+- Validate coupon codes.
+- Apply discounts during checkout.
+- Implement coupon expiration dates.
+- Add minimum purchase requirements.
+- Prevent duplicate coupon usage.
+- Set coupon usage limits.
+
+## API Status
+
+- **Status:** Sample response provided.
+- **Response Format:** JSON
+- **Operation Documented:** GET All Coupons
+- **Records in Sample:** 2
+
+## Author
+
+**Rudra**
+
+## License
+
+This project is intended for educational and development purposes.
