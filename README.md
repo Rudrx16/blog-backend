@@ -391,3 +391,154 @@ Example:
 ## License
 
 This project is intended for educational and development purposes.
+
+
+# Category Management REST API
+
+A RESTful backend API for managing product categories. This API retrieves category information, including category names and descriptions, in JSON format. It helps organize products into different categories for an E-Commerce or content management application.
+
+## Base URL
+
+```text
+https://blog-backend-ayla.onrender.com
+```
+
+## API Endpoints
+
+### 1. Get All Categories
+
+Retrieves all categories stored in the database.
+
+- **Method:** `GET`
+- **Endpoint:** `/api/category`
+- **Full URL:** https://blog-backend-ayla.onrender.com/api/category
+- **Content-Type:** `application/json`
+
+#### Example Request
+
+```http
+GET /api/category
+```
+
+#### Example Response
+
+```json
+{
+  "errors": false,
+  "data": [
+    {
+      "_id": "6b178204e6fff2c6e02ce3a7",
+      "name": "Mango Drink",
+      "description": "Refreshing Drink",
+      "createdAt": "2026-12-08T04:05:24.706Z",
+      "updatedAt": "2026-12-08T04:05:24.706Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b19477c29324f55a81005c3",
+      "name": "mango juice",
+      "description": "fresh juice",
+      "createdAt": "2026-12-09T12:20:12.762Z",
+      "updatedAt": "2026-12-09T12:20:12.762Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b1fd88e0889eecbbdb3ce7f",
+      "name": "Hoodie",
+      "createdAt": "2026-12-14T11:52:46.134Z",
+      "updatedAt": "2026-12-14T11:52:46.134Z",
+      "__v": 0
+    },
+    {
+      "_id": "6b20a88eabe7c23fe2f2dfb1",
+      "name": "Hoodie",
+      "createdAt": "2026-12-15T02:40:14.755Z",
+      "updatedAt": "2026-12-15T02:40:14.755Z",
+      "__v": 0
+    }
+  ]
+}
+```
+
+## Response Structure
+
+| Field | Description |
+|---|---|
+| errors | Indicates whether an error occurred |
+| data | Contains the list of categories |
+| _id | Unique category identifier |
+| name | Name of the category |
+| description | Description of the category (optional) |
+| createdAt | Category creation timestamp |
+| updatedAt | Last modification timestamp |
+| __v | Mongoose version key |
+
+## Technologies Used
+
+- **Node.js** – JavaScript runtime environment.
+- **Express.js** – Backend web application framework.
+- **MongoDB** – NoSQL database for storing category information.
+- **Mongoose** – MongoDB object data modeling library.
+- **REST API** – Communication between frontend and backend.
+- **JSON** – Data exchange format.
+
+## How to Test the API
+
+1. Open Postman or a web browser.
+2. Enter the API URL:
+
+   `https://blog-backend-ayla.onrender.com/api/category`
+
+3. Select the `GET` method in Postman.
+4. Click the **Send** button.
+5. View the JSON response containing all category records.
+
+## Error Handling
+
+The API uses an `errors` field to indicate whether an error occurred.
+
+Example:
+
+```json
+{
+  "errors": true,
+  "message": "Something went wrong"
+}
+```
+
+*This is an illustrative error response.*
+
+## Project Features
+
+- Retrieve all available categories.
+- Store category names.
+- Maintain optional category descriptions.
+- Generate unique category identifiers.
+- Track category creation and modification timestamps.
+- Organize products using categories.
+- Retrieve category information in JSON format.
+
+## Future Enhancements
+
+- Create new categories.
+- Update existing categories.
+- Delete categories.
+- Search categories by name.
+- Filter products by category.
+- Prevent duplicate category names.
+- Implement category-based product management.
+
+## API Status
+
+- **Status:** Sample response provided.
+- **Response Format:** JSON
+- **Operation Documented:** GET All Categories
+- **Records in Sample:** 4
+
+## Author
+
+**Rudra**
+
+## License
+
+This project is intended for educational and development purposes.
